@@ -1,4 +1,5 @@
 # 1.1 TEAM INTRODUCTION
-![]("C:\Users\madan nayak\Pictures\Screenshots\Screenshot 2024-05-02 232956.png")
+
 
    
+![Screenshot 2024-05-02 232956](https://github.com/Sourabh878/DSA-PROJECT/assets/168700194/edd2eb70-bc1e-4f19-82fd-52267266dbfa)
